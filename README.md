@@ -1,8 +1,10 @@
 # 🚀 Nebula Quest
 
 **Explore the universe. Discover new galaxies. Begin your adventure!**
+chapter : Fraction 
+class room activity 
 
-Nebula Quest is an interactive space exploration game developed using Base44 AI. Players can explore procedurally generated galaxies, discover alien civilizations and upgrade their interstellar spacecraft.
+Nebula Quest is an interactive space exploration game developed using Base44 AI . Players can explore procedurally generated galaxies, discover alien civilizations and upgrade their interstellar spacecraft.
 
 ### 🌌 Project Details
 - **Project Name:** Nebula Quest
